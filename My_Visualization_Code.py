@@ -1,3 +1,17 @@
+"""
+Presidential Fellows Data Analysis Project
+
+This file contains the Python visualization code
+independently developed by me for the project.
+
+The visualizations were created to examine and
+communicate findings related to the Presidential
+Fellows program.
+"""
+
+
+
+
 import pandas as pd
 import matplotlib.pyplot as plt
 import numpy as np
