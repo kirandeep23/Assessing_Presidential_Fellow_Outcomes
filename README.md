@@ -7,7 +7,7 @@ Tools: Python, pandas, Excel, Tableau.
 My contributions:
 - Cleaned and organized institutional datasets.
 - Evaluated data quality, including duplicate records, missing variables, and timeline consistency.
-- Analyzed retention and graduation trends.
+- Analyzed graduation trends, academic awards, and honors thesis completion.
 - Developed an updatable dashboard to support ongoing analysis.
 - Presented findings to project mentors and stakeholders.
   
