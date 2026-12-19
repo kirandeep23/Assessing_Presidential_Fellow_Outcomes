@@ -1,5 +1,7 @@
 Project title: Assessing Presidential Fellow Outcomes
 
+![Presidential Fellows Project Preview](Final-Visualizations/honors_thesis.png)
+
 Overview: An institutional data analysis project examining the outcomes of Bucknell's Presidential Fellows program in comparison with the general student population.
 
 Tools: Python, pandas, Excel, Tableau.
